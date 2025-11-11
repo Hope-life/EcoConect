@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoConnect - Sustentabilidade</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar">
+  <div class="navbar-content">
+    <div class="logo">
+      <a href="http://127.0.0.1:5500/index.html">EcoConnect</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
+      <li><a href="http://127.0.0.1:5500/sobre.html">Sobre</a></li>
+      <li><a href="http://127.0.0.1:5500/impacto.html" class="active">Impacto</a></li>
+      
+    </ul>
+  </div>
+</nav>
+
+<!-- Page Content -->
+<section class="bilingual-poster">
+  <h1>Think Global, Code Local</h1>
+  <p class="slogan">Technology for a Better World</p>
+  
+  <div class="content">
+    <div class="project-description">
+      <h3>Objetivo do Projeto</h3>
+      <p>Este projeto promove o uso da tecnologia para a educação e a colaboração global, com foco na segurança online e na diversidade.</p>
+    </div>
+  </div>
+
+  <!-- YouTube Video -->
+  <div class="video-container">
+    <h3>Assista ao Vídeo sobre o Projeto</h3>
+    <div class="video-wrapper">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/QJ7KVunwJwo?si=1nqwdldBM1ean-oX" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<style>
+    /* Estilo da página */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #dad0d03f;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .bilingual-poster {
+      background-color: #57161600;
+      padding-top: 150px;
+      border-radius: 10px;
+      max-width: 800px;
+      width: 100%;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    .bilingual-poster h1 {
+      font-size: 36px;
+      color: #4CAF50;
+      margin-bottom: 10px;
+    }
+
+    .slogan {
+      font-size: 20px;
+      color: #77171700;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .project-description {
+      margin-bottom: 30px;
+    }
+
+    .project-description h3 {
+      font-size: 24px;
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    .content {
+      display: flex;
+      justify-content: space-between;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+     
+    }
+
+    .bullet-points,
+    .portuguese-content {
+      width: 48%;
+    }
+
+    .bullet-points h3,
+    .portuguese-content h3 {
+      font-size: 20px;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .bullet-points ul,
+    .portuguese-content ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .bullet-points li,
+    .portuguese-content li {
+      font-size: 16px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .portuguese-content {
+      display: none; /* Escondendo conteúdo em português inicialmente */
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        flex-direction: column;
+      }
+
+      .bullet-points,
+      .portuguese-content {
+        width: 100%;
+      }
+    }
+  </style>
+  </body>
+</html>

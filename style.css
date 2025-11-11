@@ -1,0 +1,399 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  padding-top: 80px; /* Ajusta a margem para não sobrepor conteúdo na parte superior */
+}
+
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;  /* Centraliza o conteúdo da navbar */
+  padding: 20px;
+  padding-top: 40px;
+  background-color: #f4f8f5;
+  color: white;
+  z-index: 10;
+
+  
+  
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: center; /* Centraliza o conteúdo da navbar */
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  margin-right: 40px;
+}
+
+.logo a {
+  font-size: 24px;
+  font-weight: bold;
+  color: rgb(54, 52, 52);
+  text-decoration: none;
+}
+
+/* Estilo para o link ativo */
+.nav-links li a.active {
+  color: #f0e9e9e0; /* Cor do texto do link ativo */
+  background-color: #226825; /* Cor de fundo do link ativo */
+  border-radius: 5px;
+  padding-bottom: 2px;
+  padding-left: 4px;
+  padding-right: 4px;
+}
+
+/* Efeito de hover para o logo */
+.logo a:hover {
+  color: #226825; /* Cor verde ao passar o mouse */
+  transform: scale(1.1); /* Aumenta o tamanho do texto */
+}
+
+.nav-links {
+  display: flex;
+  list-style-type: none;
+}
+
+.nav-links li {
+  margin-right: 20px;
+}
+
+.nav-links a {
+  color: rgb(54, 51, 51);
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s ease; /* Adiciona uma transição suave */
+}
+
+.nav-links a:hover {
+  color: #226825; /* Muda a cor para verde no hover */
+}
+
+.navbar .cta-button {
+  display: none;  /* Remove o botão do lado direito */
+}
+
+
+/* Remover margem superior no conteúdo para ajustar com a navbar */
+body {
+  margin-top: 0; /* Remove qualquer margem superior */
+}
+
+
+.cta-button a {
+  background-color: #1E7B3B;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.main-content {
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #e4dfdf85;
+  margin-top: none;
+}
+
+.hero h1 {
+  font-size: 66px;
+  margin-bottom: 20px;
+  
+}
+
+.hero .highlight {
+  color: #1a7041; /* Cor diferente para a palavra destacada */
+}
+
+.hero p {
+  font-size: 18px;
+  color: #333333;
+  margin-bottom: 50px;
+}
+
+.buttons a {
+  background-color: #008CBA;
+  color: white;
+  padding: 15px 30px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  
+}
+
+.buttons .btn-android {
+  background-color: #4CAF50;
+}
+
+.buttons .btn-ios {
+  background-color: #1E7B3B;
+}
+
+
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: center;  /* Centraliza os itens horizontalmente */
+  align-items: center;
+  gap: 10px; /* Diminui o espaço entre os itens */
+}
+
+.stat {
+  text-align: center;
+  position: relative;
+  
+}
+
+.stat h3 {
+  font-size: 32px;
+  color: #4CAF50;
+}
+
+.stat p {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.4;
+  margin-top: 5px;
+}
+
+/* Divisória vertical */
+.divider {
+  width: 2px;  /* Largura da linha divisória */
+  height: 40px;  /* Ajusta a altura da linha divisória */
+  background-color: #ddd;  /* Cor da linha divisória */
+  margin: 0 100px;  /* Reduz o espaço horizontal */
+}
+
+/* Botões */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px; /* Diminui o espaço entre os botões */
+}
+
+.buttons .btn-android,
+.buttons .btn-ios {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 30px;
+  font-size: 16px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  width: auto;
+  transition: background-color 0.3s;
+  margin-bottom: 100px;
+}
+
+.buttons .btn-android:hover,
+.buttons .btn-ios:hover {
+  background-color: #4157b9; /* Efeito de hover nos botões */
+}
+
+
+
+/* Seção Impacto Global */
+.impacto-global {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f4f4f4;
+}
+
+.impacto-global h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.impacto-global .highlight {
+  color: #188333; /* Cor diferente para a palavra destacada */
+}
+
+.impacto-global p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+  line-height: 1.5;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card .icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card p {
+  font-size: 16px;
+  color: #777;
+  line-height: 1.4;
+}
+
+/* Botão Saiba Mais */
+.btn-saiba-mais {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn-saiba-mais:hover {
+  background-color: #366aa7; /* Efeito de hover no botão */
+}
+
+
+
+/* Footer */
+.footer {
+  background-color: #212121;
+  color: #ffffff;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  width: 25%;
+}
+
+.footer-logo h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 16px;
+  color: #bbb;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  width: 60%;
+}
+
+.footer-section {
+  width: 30%;
+}
+
+.footer-section h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.footer-section ul {
+  list-style-type: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 8px;
+}
+
+.footer-section ul li a {
+  color: #bbb;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  color: #00aaff;
+}
+
+/* Estilos para os ícones de redes sociais */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.social-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background-color: #333;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 20px;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.social-icon:hover {
+  background-color: #00aaff;
+  color: #0c7c31;
+}
+
+/* Cores para cada rede social */
+.social-icon.facebook {
+  background-color: #00000000;
+}
+
+.social-icon.instagram {
+  background-color: #e1306b00;
+}
+
+.social-icon.twitter {
+  background-color: #1da0f200;
+}
+
+.social-icon.linkedin {
+  background-color: #0076b500;
+}
+
+
+.footer-bottom {
+  margin-top: 40px;
+  font-size: 14px;
+  color: #888;
+}
